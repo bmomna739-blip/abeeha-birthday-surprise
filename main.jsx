@@ -53,7 +53,7 @@ function App(){
    </div>}
    {page===9&&<div className="center birthday">
     <p className="eyebrow">PAGE 10 / HAPPY BIRTHDAY, MY DEAR ABEEHA</p>   <p className="score-line">Your bestie score: <strong>{score}/10</strong> ♡</p>
-    <h1>Happy Birthday<br/><em>to my forever favorite!</em></h1>
+    <h1>Happy Birthday!<br/><em>to my forever favorite!</em></h1>
     <div className="cake-scene">
       <div className="balloon b1">♡</div><div className="balloon b2">♡</div><div className="balloon b3">♡</div>
       <div className="cake"><div className="candles"><span className={blown?'off':''}/><span className={blown?'off':''}/><span className={blown?'off':''}/></div><div className="icing">♡　♡　♡</div><div className="cake-top"/><div className="cake-bottom"/></div>
