@@ -52,7 +52,7 @@ function App(){
     <div className="actions"><button className="back" onClick={()=>nav(7)}>← Back</button><button onClick={()=>{if([6,7,8,9].some(i=>answers[i]===undefined)){setWrong(true);return}finish()}}>See my score →</button></div>
    </div>}
    {page===9&&<div className="center birthday">
-    <p className="eyebrow">PAGE 10 / HAPPY BIRTHDAY, MY DEAR ABEEHA</p>\n    <p className="score-line">Your bestie score: <strong>{score}/10</strong> ♡</p>
+    <p className="eyebrow">PAGE 10 / HAPPY BIRTHDAY, MY DEAR ABEEHA</p>   <p className="score-line">Your bestie score: <strong>{score}/10</strong> ♡</p>
     <h1>Happy Birthday<br/><em>to my forever favorite!</em></h1>
     <div className="cake-scene">
       <div className="balloon b1">♡</div><div className="balloon b2">♡</div><div className="balloon b3">♡</div>
