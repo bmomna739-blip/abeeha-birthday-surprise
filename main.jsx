@@ -1,4 +1,4 @@
-yuphiimport React, {useState} from 'react';
+import React, {useState} from 'react';
 import {createRoot} from 'react-dom/client';
 import './style.css';
 
@@ -49,7 +49,10 @@ function App(){
     <p className="eyebrow">PAGE 09 / FINAL ROUND</p><h1>Four last little things… <em>for my favorite girl.</em></h1>
     {questions.slice(6).map((q,k)=>{let i=k+6;return <div className="mini-q" key={i}><h3>{i+1}. {q.q}</h3><div className="mini-options">{q.opts.map((v,j)=><button key={v} className={`option ${answers[i]===j?'selected':''}`} onClick={()=>choose(i,j)}>{v}<span>{answers[i]===j?'♥':'♡'}</span></button>)}</div></div>})}
     {wrong&&<p className="error">Answer all four to see your result 💕</p>}
-    <div className="actions"><button className="back" onClick={()=>nav(7)}>←<button onClick={finish}>See my score →</button></div>
+    <div className="actions">
+  <button className="back" onClick={()=>nav(7)}>← Back</button>
+  <button onClick={finish}>See my score →</button>
+</div>
    </div>}
    {page===9&&<div className="center birthday">
     <p className="eyebrow">PAGE 10 / HAPPY BIRTHDAY, MY DEAR ABEEHA</p>   <p className="score-line">Your bestie score: <strong>{score}/10</strong> ♡</p>
