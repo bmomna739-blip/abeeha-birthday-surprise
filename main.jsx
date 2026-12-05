@@ -1,4 +1,4 @@
-import React, {useState} from 'react';
+hiimport React, {useState} from 'react';
 import {createRoot} from 'react-dom/client';
 import './style.css';
 
@@ -21,7 +21,7 @@ function App(){
  const chooseDate=(v)=>{if(v==='22 November 2022'){setWrong(false);setPage(2)}else setWrong(true)};
  const choose=(i,v)=>setAnswers(p=>({...p,[i]:v}));
  const nextQuiz=(i)=>{if(answers[i]===undefined){setWrong(true);return}setWrong(false);setPage(p=>p+1)};
- const finish=()=>{let s=questions.reduce((n,q,i)=>n+(answers[i]===q.a?1:0),0);setScore(s);setPage(8)};
+ const finish=()=>{let s=questions.reduce((n,q,i)=>n+(answers[i]===q.a?1:0),0);setScore(s);setPage(9)};
  const progress=page>=2&&page<=7?page-1:page===8?7:0;
  const nav=(p)=>{setWrong(false);setPage(p)};
  return <main className="app">
